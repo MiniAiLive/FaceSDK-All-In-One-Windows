@@ -4,7 +4,7 @@
 
 ## Quick start
 
-- [ ] Download the [Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1q6yboTIeCX-UeOq-blvqTLYDYGLcw8q8/view?usp=drive_link).
+- [ ] Download the [Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1BMMWAnoMvh8Fpn5u_0d3YP0C9Ugajepi/view?usp=sharing).
 
 # MiniAiLive Windows Server SDK: installation and user guide
 
