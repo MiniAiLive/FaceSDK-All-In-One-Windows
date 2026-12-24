@@ -1,3 +1,11 @@
+# MiniAiLive All-in-One Face SDK for Windows.
+
+**Fully on-premise facial biometric SDK for Windows.** The SDK brings together face recognition, face liveness detection, and face attribute analysis in one Linux Server integration.
+
+## Quick start
+
+- [ ] Download the [Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1q6yboTIeCX-UeOq-blvqTLYDYGLcw8q8/view?usp=drive_link).
+
 # MiniAiLive Windows Server SDK: installation and user guide
 
 The MiniAiLive Windows Server SDK runs face detection, face matching, face search, liveness and photo quality checks on your own PC. It includes a web page for testing and an HTTP API for your own software. Photos are sent only to this local server.
