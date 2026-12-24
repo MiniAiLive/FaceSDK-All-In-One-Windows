@@ -100,6 +100,8 @@ cd C:\MiniAiLive\Face-Windows
 ```
 
 It prints a device code that starts with `MAIMC.`:
+<img width="1122" height="633" alt="2026-12-24 07_45_09-Local Disk (D_) - File Explorer" src="https://github.com/user-attachments/assets/e3789457-0b72-41b7-826b-2247eba94438" />
+
 
 ```text
 Device code (send this for your license key):
@@ -125,6 +127,8 @@ Use whichever way is easiest:
 - **In the server window:** paste the key when it asks for it, then press Enter.
 - **On the web page:** press Enter in the server window to skip the question, open <http://127.0.0.1:9092>, and paste the key in the **License** tab.
 - **As a file:** save the key as `license.txt` in the SDK folder, on one line with nothing else in the file. Then restart the server.
+<img width="1122" height="636" alt="2026-12-24 07_49_12-Screenshots - File Explorer" src="https://github.com/user-attachments/assets/31abbc69-a5c3-4ca0-81a2-24c7cf304d09" />
+
 
 The server window shows `License OK` when the key works. The key is saved in `license.txt` and used every time the server starts.
 
@@ -133,6 +137,7 @@ The server window shows `License OK` when the key works. The key is saved in `li
 ## 4. Start and stop the server
 
 **Start:** double-click `run.bat`, or run it in PowerShell. Keep the window open while you use the server.
+<img width="1918" height="761" alt="2026-12-24 07_50_11-Screenshots - File Explorer" src="https://github.com/user-attachments/assets/8548aa90-44dc-44af-9bb1-054ccd349967" />
 
 ```text
 Activating license.txt …
