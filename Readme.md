@@ -1,6 +1,6 @@
 # MiniAiLive All-in-One Face SDK for Windows.
 
-**Fully on-premise facial biometric SDK for Windows.** The SDK brings together face recognition, face liveness detection, and face attribute analysis in one Linux Server integration.
+**Fully on-premise facial biometric SDK for Windows.** The SDK brings together face recognition, face liveness detection, and face attribute analysis in one Windows Server integration.
 
 ## Quick start
 
